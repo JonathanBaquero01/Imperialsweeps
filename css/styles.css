@@ -662,6 +662,10 @@ img {
 }
 
 /* Boost logos whose image files have wider transparent padding */
+.casino-card__logo[alt*="Pulsz" i] {
+  --logo-scale: 1.1;
+}
+
 .casino-card__logo[alt*="RealPrize" i],
 .casino-card__logo[alt*="Real Prize" i] {
   --logo-scale: 1.45;
